@@ -1,0 +1,11 @@
+streamlit
+pandas
+requests
+plotly
+faker
+email-validator
+python-dateutil
+jinja2
+beautifulsoup4
+cryptography
+
